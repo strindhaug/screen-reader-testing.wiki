@@ -30,7 +30,7 @@ TB:
  
 TB:
 
-> kå err fem komma fem null
+> kå err fem og-en-halv
 
 Den etter min mening litt gammelmodige skrivemåten med kr før beløpet bør helst leses som om kroner kommer etter beløpet siden det er slik alle normalt uttaler det på norsk.  Det er også ok å lese "kroner" før beløpet, men da _må_ det leses som et desimaltall; med eller uten uttalt komma; å uttale det som "kroner fem og femti øre" høres veldig merkelig ut.
 
@@ -75,6 +75,12 @@ Hvis NOK leses som et ord (altså ikke staves eller lest som "norske kroner"), m
  - hundre dollar
  - OK: dollar hundre
 
+TB:
+
+> ett hundre amerikanske dollar
+
+Igjen dollar brukes i flere land enn USA, dette ville vært en god lesning av "USD 100" eller "100 USD"
+
 ### 100$
 
  - hundre dollar
@@ -85,3 +91,24 @@ Hvis NOK leses som et ord (altså ikke staves eller lest som "norske kroner"), m
  - to (komma) femti dollar
  - OK: dollar to (komma) femti
 
+> dollar ti på tre
+
+Dette er en ganske merkelig lesning, pussig nok leser den her dollar tegnet bare som "dollar" som er riktig, men så mistolker den 2.50 som et klokkeslett istedenfor valuta.
+
+### $2,50
+
+ - to dollar (og) femti sent
+ - to (komma) femti dollar
+ - OK: dollar to (komma) femti
+
+### USD 2,30 og USD 2.30 
+ - to amerikanske dollar (og) tretti sent
+ - to (komma) tretti amerikanske dollar
+ - OK: to (komma) tretti u ess de 
+
+### 2.30 USD og 2,30 USD
+
+ - to amerikanske dollar (og) tretti sent
+ - to (komma) tretti amerikanske dollar
+ - OK: to (komma) tretti u ess de 
+ - OK: u ess de to (komma) tretti 
