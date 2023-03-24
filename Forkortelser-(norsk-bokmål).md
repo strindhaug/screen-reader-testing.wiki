@@ -1,3 +1,5 @@
+<div lang="nb">
+
 ## Forklaring
 Formatet på alle testene er slik: en overskrift med test stringen som skal leses. Så en liste med akseptable måter det kan leses opp på skrevet kun med ord og staving skrevet fonetisk ingen symboler. De beste lesningene kommer først, eventuelle varianter som fungerer til nød kommer til sist i listen prefikset med "OK".
 Hvis det er to helt likeværdige lesninger er de skrevet på samme linje adskilt med vertikal strek, elementer som som kan droppes er i parentes. Noen ikke standard ord som f.eks. fonetisk lesning av forkortelser er skrevet mellom skråstreker, primært bruker jeg bare norsk rettskrivning med kolon for å antyde lang vokal eller lang konsonant.
@@ -210,3 +212,4 @@ Det ville vært morsomt om noen skjermlesere gjetter at det er 1914 siden det tr
 
 ### onsdag 03:20
 
+</div>
