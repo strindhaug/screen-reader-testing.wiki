@@ -91,9 +91,9 @@ Igjen dollar brukes i flere land enn USA, dette ville vært en god lesning av "U
  - to (komma) femti dollar
  - OK: dollar to (komma) femti
 
-> dollar ti på tre
+> dollar **ti på tre**
 
-Dette er en ganske merkelig lesning, pussig nok leser den her dollar tegnet bare som "dollar" som er riktig, men så mistolker den 2.50 som et klokkeslett istedenfor valuta.
+Dette er en ganske merkelig lesning, pussig nok leser den her dollar tegnet bare som "dollar" som er riktig, men så mistolker den 2.50 som et klokkeslett istedenfor valuta. Det er jo bra at den forstår det litt nonstandard klokkeslett formatet med punktum, men når det kommer etter et dollar tegn burde jo konteksten ganske tydelig antyde at det ikke er et klokkeslett. 
 
 ### $2,50
 
@@ -112,3 +112,20 @@ Dette er en ganske merkelig lesning, pussig nok leser den her dollar tegnet bare
  - to (komma) tretti amerikanske dollar
  - OK: to (komma) tretti u ess de 
  - OK: u ess de to (komma) tretti 
+
+
+## Klokkeslett og dato
+
+### 2020-01-01
+
+ - første januar tjue tjue
+ - første januar to tusen og tjue
+ - første i første tjue tjue
+ - OK: to tusen og tjue null-en null-en
+
+### 2020-12-24
+
+ - tjuefjerde desember tjue tjue
+ - tjuefjerde desember to tusen og tjue
+ - tjuefjerde i tolvte tjue tjue
+ - OK: to tusen og tjue tolv tjuefire
