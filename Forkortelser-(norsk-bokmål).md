@@ -69,6 +69,10 @@ Hvis NOK leses som et ord (altså ikke staves eller lest som "norske kroner"), m
  - seisten komma tjue /se:k/
  - seisten komma tjue ess e kå
 
+VO: 
+> seisten komma tjue *sekunder*
+
+Virker ikke som om VO bryr seg om upper eller lower case og ser derfor ikke forskjell på SEK (svenske kroner) og sek (sekunder).
 
 ### $100
 
@@ -162,6 +166,14 @@ Samme dato og tid som ovenfor pluss:
 
 (Ingen bruker disse superkompakte formatene i praksis, så jeg bryr meg ikke om denne leses opp som en slags kode)
 
+## RFC 3339 og lignende pseudo-ISO-format
+
+Dette er i praksis slik de fleste skriver datoer med klokkeslett i mer ISO-aktig format:
+
+### 2023-03-24 09:00
+
+### 2023-03-24 kl. 09:00
+
 ## Klokkeslett og dato, vanlig norsk skrivemåte
 
 ### den 5. juni 2014
@@ -186,4 +198,15 @@ Samme dato og tid som ovenfor pluss:
 
 Selv om disse to er eksempler på ok norsk skrivemåte i følge språkrådet, så bryr jeg meg ikke om den leser dette opps kun som tall, siden dette uansett er en tvetydig skrivemåte.
 Det ville vært morsomt om noen skjermlesere gjetter at det er 1914 siden det tross alt var mest på 1900 tallet vi fortsatt drev å prøvde å spare papir eller lagringsplass på å droppe århundre.
+
+
+### den 5. juni 2014 kl. 02:00
+
+### i morgen kl. 15:45
+
+### kl. 22:23
+
+### mandag 02:00
+
+### onsdag 03:20
 
