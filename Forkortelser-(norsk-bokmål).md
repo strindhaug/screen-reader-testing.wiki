@@ -114,7 +114,7 @@ Dette er en ganske merkelig lesning, pussig nok leser den her dollar tegnet bare
  - OK: u ess de to (komma) tretti 
 
 
-## Klokkeslett og dato
+## ISO 8601 datoformat
 
 ### 2020-01-01
 
@@ -123,9 +123,67 @@ Dette er en ganske merkelig lesning, pussig nok leser den her dollar tegnet bare
  - første i første tjue tjue
  - OK: to tusen og tjue null-en null-en
 
+TB:
+
+> to-null to-null-nul en-null-en
+
+Det er ikke bare skuffende at bokmålsmotoren ikke forstår ISO 8601 datoformatet og ikke leser det som en dato, men at den også fullstendig ignorerer bindestrekene og leser siffer for siffer "gruppert" (anntydet gruppering med tonefall og rytme) helt vilkårlig så det egentlig høres ut som om den leser dette "20 200 101" som om det er en kode eller telefonnumer. 
+
 ### 2020-12-24
 
  - tjuefjerde desember tjue tjue
  - tjuefjerde desember to tusen og tjue
  - tjuefjerde i tolvte tjue tjue
  - OK: to tusen og tjue tolv tjuefire
+
+TB: leser også dette som et telefonnummer med 
+
+### 2023-03-24T09:00   
+
+(isodato og tid uten tidssone, skal antas å være lokal tid)
+
+Samme dato som ovenfor pluss:
+ - klokka null ni (nullnull) (lokal tid)
+ - klokka ni (om morgenen) (lokal tid)
+
+
+### 2023-03-24T09:00:12+00:00
+
+(isodato og tid med 0 offset fra UTC. Bør leses som UTC eller zulu-tid)
+
+Samme dato og tid som ovenfor pluss:
+ - u te se | universell tid
+ - zulutid
+ - OK: ge em te | greenich mean time
+
+### 2023-03-24T09:00:12Z
+
+### 20230324T090012Z
+
+(Ingen bruker disse superkompakte formatene i praksis, så jeg bryr meg ikke om denne leses opp som en slags kode)
+
+## Klokkeslett og dato, vanlig norsk skrivemåte
+
+### den 5. juni 2014
+
+ - den femte juni tjue fjorten
+ - den femte juni to-tusen (og) fjorten
+
+### 5. juni 2014
+
+ - femte juni tjue fjorten
+ - femte juni to-tusen (og) fjorten
+
+### 5.6.2014 | 05.06.2014
+
+ - femte juni tjue fjorten
+ - femte i sjette tjue fjorten
+ - femte juni to-tusen (og) fjorten
+ - femte i sjette to-tusen (og) fjorten
+
+
+### 5.6.14 | 05.06.14
+
+Selv om disse to er eksempler på ok norsk skrivemåte i følge språkrådet, så bryr jeg meg ikke om den leser dette opps kun som tall, siden dette uansett er en tvetydig skrivemåte.
+Det ville vært morsomt om noen skjermlesere gjetter at det er 1914 siden det tross alt var mest på 1900 tallet vi fortsatt drev å prøvde å spare papir eller lagringsplass på å droppe århundre.
+
